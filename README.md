@@ -20,7 +20,7 @@ I'm a cybersecurity and risk professional with a background in IT compliance, bu
 I'm developing independent cybersecurity case studies covering risk assessments, AI governance and AWS IAM security. Completed projects and supporting documentation will be published here.
 
 ## Connect With Me
-🌐 Website: https://kevettaboateng.com
+🌐 Website: https://kevettaboateng.framer.website
 
 💼 LinkedIn: https://www.linkedin.com/in/kevetta-boateng/
 
