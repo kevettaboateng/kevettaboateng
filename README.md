@@ -18,6 +18,10 @@ I'm a cybersecurity and risk professional with a background in IT compliance, bu
 
 ## Portfolio Projects
 I'm developing independent cybersecurity case studies covering risk assessments, AI governance and AWS IAM security. Completed projects and supporting documentation will be published here.
+## Portfolio Projects
+
+- **[Third-Party Cyber Risk Review](https://github.com/kevettaboateng/Third-Party-Vendor-Risk-Review)**: end-to-end security review of a critical KYC vendor at a regulated brokerage, covering risk tiering, SOC 2 Type II analysis, AI vendor risk and a risk decision memo.
+- **[AI Tool Governance Review](https://github.com/kevettaboateng/AI-Tool-Governance-Review)**: intake-to-decision review of an AI coding assistant, covering EU AI Act classification, NIST AI RMF, an AI risk assessment, a usage standard and logging controls.
 
 ## Connect With Me
 🌐 Website: https://kevettaboateng.framer.website
